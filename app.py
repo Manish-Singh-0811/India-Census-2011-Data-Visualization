@@ -22,7 +22,7 @@ plot=st.sidebar.button('Plot Graph')
 if plot:
     st.text('Size reflects Primary parameter')
     st.text('Color reflects Secondary parameter')
-    
+
     if selected_state=='Overall India':
         #plot for India
         fig = px.scatter_mapbox(df,
